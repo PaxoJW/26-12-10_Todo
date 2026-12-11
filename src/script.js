@@ -1,5 +1,6 @@
 import "./style.css";
 
+//Todo factory function
 function Todo() {
     const title;
     const description;
@@ -11,14 +12,22 @@ function Todo() {
     return {};
 }
 
+//project factory function
 function project() {
     const todos;
 }
 
-function createTodo() {
-    Todo();
-}
+//IIFE containing all todo functions
+const todoFnc = (function() {
+    const createTodo = () => Todo();
+    function completeTodo() {
+        Todo.complete ? Todo.complete = false : Todo.complete = true;
+    }
+})();
 
-function completeTodo() {
-    Todo.complete ? Todo.complete = false : Todo.complete = true;
-}
+
+//IIFE containing all project functions
+const projFnc = (function() {
+    const createProj = () => project();
+})
+
