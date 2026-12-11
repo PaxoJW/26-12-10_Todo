@@ -3,6 +3,7 @@ import "./style.css";
 //Todo factory function
 function Todo() {
     const title;
+    const id = crypto.randomUUID();
     const description;
     const dueDate;
     const priority;
@@ -14,6 +15,8 @@ function Todo() {
 
 //project factory function
 function project() {
+    const name;
+    const id = crypto.randomUUID();
     const todos;
 }
 
@@ -30,4 +33,5 @@ const todoFnc = (function() {
 const projFnc = (function() {
     const createProj = () => project();
 })
+
 
